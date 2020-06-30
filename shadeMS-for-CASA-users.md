@@ -7,5 +7,8 @@ plotms(vis=msfile, xaxis='freq', yaxis='amp', field='0', antenna='*&&&', colorax
 shadems msfiles/medium.ms --xaxis FREQ --yaxis DATA:amp --field 0 --corr XX,YY --xmin 0.85e9 --xmax 1.712e9
 ```
 
+| PlotMS | shadeMS |
+| :---   |    ---: |
+|xaxis='freq', | --xaxis FREQ
 
 
