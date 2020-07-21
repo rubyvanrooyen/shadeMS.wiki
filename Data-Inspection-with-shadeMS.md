@@ -7,6 +7,8 @@ Generally by averaging over the widest bandwith (wideband) spectral window in th
 
 **Assumption**: Standard CASA measurement set with no or basic flagging applied
 
+Looking at the passband is essential for L-band data, where basically only 40% of the MeerKAT L-band sub-band is really clean.
+
 
 ### Bandpass inspection: amplitude over frequency
 
@@ -14,12 +16,8 @@ Generally by averaging over the widest bandwith (wideband) spectral window in th
 ### Time series inspection: amplitude over time
 
 
-Looking at the passband is essential for L-band data.
-Basically only 40% of the MeerKAT L-band sub-band is really clean.
-If a satellite passes close to the target, the signal will saturate.
-The non-linearity of the saturated signal will change the passband and cause harmonic spikes in the passband.
-Average over channel to create a time series over the observation to identify timestamps to remove
 
-(may be useful for higher frequencies as 5G and other telecoms encroach -- atmospheric issues as clouds pass by -- also for UHF since we are sensitive to the ionosphere and solar cycles.)
+
+
 
 
