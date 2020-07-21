@@ -1,3 +1,5 @@
+# Data inspection
+
 ## Plotting options when flagging data or identifying data to flag
 Generally, some level of standard flagging is applied at the start of data processing.
 Followed by various data views to find and identify time and frequency dependent features due to RFI or instrument issues.
