@@ -1,14 +1,11 @@
 # Data inspection
-Inspecting data quality and quick visualisation.
+**Aim**: Inspecting data quality and quick visualisation.
+
+The initial step to a typical radio imaging workflow is that some level of standard flagging is applied at the start of data processing.
+Followed by various data views to find and identify time and frequency dependent features due to the atmosphere, RFI or instrument issues.
 Generally by averaging over the widest bandwith (wideband) spectral window in the observation file.
 
-Assumption:
-* Standard CASA measurement set with no or basic flagging applied
-
-
-## Plotting options when flagging data or identifying data to flag
-Generally, some level of standard flagging is applied at the start of data processing.
-Followed by various data views to find and identify time and frequency dependent features due to RFI or instrument issues.
+**Assumption**: Standard CASA measurement set with no or basic flagging applied
 
 
 ### Bandpass inspection: amplitude over frequency
