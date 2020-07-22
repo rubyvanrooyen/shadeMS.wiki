@@ -1,0 +1,1 @@
+add some info on using the shadems functionality from a function call in another python script (maybe use Sandeep's caracal pipeline)
